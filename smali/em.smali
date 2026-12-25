@@ -1,0 +1,18 @@
+.class public interface abstract Lem;
+.super Ljava/lang/Object;
+.source "r8-map-id-7b444663e5a7fb22074dde70453a97259cacef777d4514752929ff94f15b5315"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+.implements Lg34;
+
+
+# virtual methods
+.method public abstract isEmpty()Z
+.end method
+
+.method public abstract l(Lzp2;)Z
+.end method
+
+.method public abstract q(Lzp2;)Lrl;
+.end method

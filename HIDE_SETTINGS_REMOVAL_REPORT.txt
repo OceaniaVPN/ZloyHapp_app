@@ -1,0 +1,18 @@
+ZloyHapp — Hide Settings runtime behavior disabled
+
+Changes verified in this source package:
+1. The Hide Settings row is skipped in both subscription editor UI variants (u58 and u68).
+2. Incoming hide-settings metadata is discarded before creating MetaParams.
+3. MetaParams hideSettings setter is a no-op and getter returns null.
+4. SubscriptionItem constructor forces legacy _hideSettings false; its legacy setter is a no-op.
+5. SubscriptionItem.F() no longer consults _hideSettings; it only preserves encrypted/encryptedUrl restrictions.
+6. Saved-state hide_settings restore/write paths are bypassed.
+7. Exported subscription links no longer append hide-settings=true.
+
+Compatibility note:
+- Legacy model fields, reflection metadata, and some resource identifiers remain for binary/data compatibility. They are inert: no UI row is created, setters do not activate the flag, and the access check ignores it.
+- encrypted and encryptedUrl are separate protections and remain active. A subscription using those modes may still show “URL blocked for changes” or remain restricted.
+
+Build status:
+- Fixed the previous Smali assembler error in l63.smali: const/4 cannot target v41. The new code writes null to v2 and moves it to v41 with move-object/from16.
+- Static checks below are performed on the source archive; this package has not been assembled into DEX or run as an APK in this environment.

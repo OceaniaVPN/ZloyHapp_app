@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?settingsBackgroundFragment"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <su.happ.proxyutility.ui.foundation.component.HappSettingsTitle
+        android:id="@id/title_category"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/layout_margin_spacing_secondary"
+        android:text="@string/title_other"
+        android:layout_marginStart="@dimen/activity_horizontal_margin" />
+    <ViewStub
+        android:id="@id/store_settings"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+    <su.happ.proxyutility.ui.foundation.component.HappForwardField
+        android:id="@id/forward_statistic"
+        android:background="@drawable/bg_text_on_main"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:title="@string/title_statistics" />
+    <su.happ.proxyutility.ui.foundation.component.HappSettingsDivider
+        android:id="@id/divider_statistic"
+        android:background="?settingsBorder"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip" />
+    <su.happ.proxyutility.ui.foundation.component.HappForwardField
+        android:id="@id/forward_logs"
+        android:background="@drawable/bg_text_on_main"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:title="@string/title_logs" />
+    <su.happ.proxyutility.ui.foundation.component.HappSettingsDivider
+        android:id="@id/divider_logs"
+        android:background="?settingsBorder"
+        android:layout_width="wrap_content"
+        android:layout_height="1.0dip" />
+    <su.happ.proxyutility.ui.foundation.component.HappForwardField
+        android:id="@id/forward_reset"
+        android:background="@drawable/bg_text_on_main"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:title="@string/title_reset"
+        app:titleColor="?settingsRed" />
+</LinearLayout>

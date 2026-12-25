@@ -1,0 +1,18 @@
+ZloyHapp — hide-settings disabled patch
+
+Base project: Happ (1)_src.zip (the full decompiled APK project supplied in this chat).
+
+What changed:
+1. MetaParams.O() now always reports Boolean.FALSE.
+2. MetaParams.G1(...) ignores attempts to set hideSettings to true.
+3. SubscriptionItem constructor and l0(...) always store _hideSettings=false.
+4. SubscriptionItem.F() no longer treats _hideSettings as a lock. It still returns locked for encrypted and encrypted-URL subscriptions.
+
+What was intentionally NOT changed:
+- happ://crypt5/... and other deep-link schemes.
+- Subscription encryption and encrypted URL processing.
+- Xray, WireGuard, VPN service, subscription import/update logic, and existing UI/theme.
+
+This archive is a modified Apktool-style source project, not a compiled/signed APK. Build it with the same phone-side tool/workflow you used for the source project. The project has not been compiled or installed here; verify on-device before replacing your current app. Existing app data should be backed up first.
+
+Note: UI text/resources related to the hide-settings option may still be present, but the option no longer has an effect on imported subscriptions. Encrypted subscriptions remain protected.

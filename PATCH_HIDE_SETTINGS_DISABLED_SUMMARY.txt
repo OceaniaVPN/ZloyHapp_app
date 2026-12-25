@@ -1,0 +1,12 @@
+PATCH SUMMARY
+
+MetaParams.smali:
+- O(): always returns Boolean.FALSE.
+- G1(Boolean): always stores Boolean.FALSE.
+
+SubscriptionItem.smali:
+- constructor: ignores argument p7 for _hideSettings.
+- l0(boolean): always writes false.
+- F(): ignores _hideSettings; still locks encrypted or encryptedUrl entries.
+
+No manifest, resources, deeplink registrations, or crypt5 handling changed.

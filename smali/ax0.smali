@@ -1,0 +1,16 @@
+.class public interface abstract Lax0;
+.super Ljava/lang/Object;
+.source "r8-map-id-7b444663e5a7fb22074dde70453a97259cacef777d4514752929ff94f15b5315"
+
+# interfaces
+.implements Lzw0;
+.implements Lu15;
+.implements Lfd8;
+
+
+# virtual methods
+.method public abstract k0()Ljava/util/List;
+.end method
+
+.method public abstract n()Z
+.end method
