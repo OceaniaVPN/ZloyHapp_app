@@ -792,7 +792,7 @@
     move-result v1
 
     .line 66
-    goto/16 :hide_settings_removed
+    goto/16 :goto_1
 
     .line 67
     .line 68
@@ -907,8 +907,7 @@
     .line 121
     .line 122
     .line 123
-    :hide_settings_removed
-
+    :goto_1
     sget v0, Lqe6;->dialog_subscription_encrypted:I
 
     .line 124
@@ -1168,16 +1167,15 @@
     .line 247
     .line 248
     .line 249
-    goto :goto_1
+    goto :goto_2
 
     .line 250
-    :cond_8
     invoke-virtual {v14}, Luu2;->R()V
 
     .line 251
     .line 252
     .line 253
-    :goto_1
+    :goto_2
     return-object v4
 
     .line 254

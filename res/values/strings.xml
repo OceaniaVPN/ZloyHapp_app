@@ -177,7 +177,7 @@ is available"</string>
     <string name="dialog_subscription_edit_title">Edit subscription</string>
     <string name="dialog_subscription_edit_title_and_url">Title and URL</string>
     <string name="dialog_subscription_encrypted">Encrypted subscription</string>
-    <string name="dialog_subscription_hide_settings"></string>
+    <string name="dialog_subscription_hide_settings" />
     <string name="dialog_subscription_update_msg_certificate">Certificate error</string>
     <string name="dialog_subscription_update_msg_check_update">Update &amp; Check</string>
     <string name="dialog_subscription_update_msg_connection_error">Connection error</string>
@@ -193,7 +193,7 @@ is available"</string>
     <string name="dialog_subscription_update_msg_restricted_access_mf">The subscription administrator has restricted access. Please contact technical support!</string>
     <string name="dialog_subscription_update_msg_time_out">Request timed out</string>
     <string name="dialog_subscription_update_msg_update">Update…</string>
-    <string name="dialog_subscription_warning_hide_settings"></string>
+    <string name="dialog_subscription_warning_hide_settings" />
     <string name="domain_dns_default">https://dns.google/dns-query</string>
     <string name="domestic_dns_default">8.8.8.8</string>
     <string name="done">Done</string>

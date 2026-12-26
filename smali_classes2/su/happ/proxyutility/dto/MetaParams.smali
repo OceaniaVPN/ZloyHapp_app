@@ -1323,7 +1323,6 @@
     .line 40
     iput-object p1, p0, Lsu/happ/proxyutility/dto/MetaParams;->pingType:Lsu/happ/proxyutility/dto/enums/EPingType;
 
-    # hide-settings was removed; discard values from old parcels/copies.
     const/4 p1, 0x0
 
     .line 41
@@ -4498,6 +4497,7 @@
 
 .method public final G1(Ljava/lang/Boolean;)V
     .locals 0
+
     return-void
 .end method
 
@@ -7199,7 +7199,9 @@
 
 .method public final O()Ljava/lang/Boolean;
     .locals 0
+
     const/4 p0, 0x0
+
     return-object p0
 .end method
 

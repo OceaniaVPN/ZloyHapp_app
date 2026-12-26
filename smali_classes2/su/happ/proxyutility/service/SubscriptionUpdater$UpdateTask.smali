@@ -3427,8 +3427,6 @@
     .line 265
     .line 266
     :goto_2
-    # Export directly from MMKV after the background subscription fetch completes.
-    invoke-static {v3}, Lsu/happ/proxyutility/feature/parser/SubscriptionParser;->onSubscriptionUpdatedFromStore(Ljava/lang/String;)V
     if-eqz v0, :cond_5
 
     .line 267

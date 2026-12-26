@@ -254,7 +254,6 @@
     .line 11
     if-ne v0, v1, :cond_0
 
-    # Ping optimization: the payload may already include the full Xray config.
     invoke-virtual {p1}, Lsu/happ/proxyutility/dto/TestPingViaProxyData;->a()Lsu/happ/proxyutility/dto/ServerConfig;
 
     move-result-object v2

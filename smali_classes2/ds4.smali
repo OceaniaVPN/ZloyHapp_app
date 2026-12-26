@@ -943,34 +943,6 @@
     .line 364
     .line 365
     .line 366
-    invoke-virtual {v8}, Lsu/happ/proxyutility/feature/main/MainActivity;->G()Lsu/happ/proxyutility/feature/main/MainViewModel;
-
-    .line 367
-    .line 368
-    .line 369
-    move-result-object v1
-
-    .line 370
-    invoke-virtual {v1}, Lsu/happ/proxyutility/feature/main/MainViewModel;->w()Z
-
-    .line 371
-    .line 372
-    .line 373
-    move-result v1
-
-    .line 374
-    const-string v2, "isRunning"
-
-    .line 375
-    .line 376
-    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
-
-    .line 377
-    .line 378
-    .line 379
-    move-result-object v0
-
-    .line 380
     invoke-virtual {v8, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
     .line 381

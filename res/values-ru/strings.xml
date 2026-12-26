@@ -167,7 +167,7 @@
     <string name="dialog_subscription_edit_title">Редактирование подписки</string>
     <string name="dialog_subscription_edit_title_and_url">Заголовок и URL</string>
     <string name="dialog_subscription_encrypted">Зашифрованная подписка</string>
-    <string name="dialog_subscription_hide_settings"></string>
+    <string name="dialog_subscription_hide_settings" />
     <string name="dialog_subscription_update_msg_certificate">Ошибка сертификата</string>
     <string name="dialog_subscription_update_msg_check_update">Обновление и проверка</string>
     <string name="dialog_subscription_update_msg_connection_error">Ошибка подключения</string>
@@ -183,7 +183,7 @@
     <string name="dialog_subscription_update_msg_restricted_access_mf">Администратор подписки ограничил доступ. Пожалуйста, обратитесь в службу технической поддержки!</string>
     <string name="dialog_subscription_update_msg_time_out">Тайм-аут</string>
     <string name="dialog_subscription_update_msg_update">Обновление…</string>
-    <string name="dialog_subscription_warning_hide_settings"></string>
+    <string name="dialog_subscription_warning_hide_settings" />
     <string name="done">Готово</string>
     <string name="downloading_status">Скачано: %d%%</string>
     <string name="downloading_status_unknown">Загрузка…</string>

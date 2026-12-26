@@ -122,7 +122,7 @@
 
     .line 1
     move-object/from16 v0, p1
-    invoke-static {v0}, Lsu/happ/proxyutility/feature/parser/ParserSettingsUi;->attach(Landroid/view/View;)V
+
     move-object/from16 v1, p0
 
     .line 2

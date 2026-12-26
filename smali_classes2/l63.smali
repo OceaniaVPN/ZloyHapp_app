@@ -473,6 +473,7 @@
 
     .line 233
     const/4 v2, 0x0
+
     move-object/from16 v41, v2
 
     .line 239

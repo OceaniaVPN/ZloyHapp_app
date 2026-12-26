@@ -341,7 +341,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_8b
+    if-eqz v3, :cond_8a
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1636,18 +1636,17 @@
 
     .line 128
     :cond_3e
-    # hide-settings metadata is no longer recognized or applied.
-    goto :cond_3f
+    goto :goto_1
 
     .line 130
-    :cond_3f
+    :goto_1
     const-string v3, "change-user-agent"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_40
+    if-eqz v3, :cond_3f
 
     .line 131
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->s1(Ljava/lang/String;)V
@@ -1655,38 +1654,38 @@
     goto/16 :goto_0
 
     .line 132
-    :cond_40
+    :cond_3f
     const-string v3, "check-url-via-proxy"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_42
+    if-eqz v3, :cond_41
 
     .line 133
     invoke-virtual {v5}, Ljava/lang/String;->length()I
 
     move-result v3
 
-    if-gtz v3, :cond_41
+    if-gtz v3, :cond_40
 
     move-object v5, v1
 
-    :cond_41
+    :cond_40
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->t1(Ljava/lang/String;)V
 
     goto/16 :goto_0
 
     .line 134
-    :cond_42
+    :cond_41
     const-string v3, "app-auto-start"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_43
+    if-eqz v3, :cond_42
 
     .line 135
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1706,14 +1705,14 @@
     goto/16 :goto_0
 
     .line 136
-    :cond_43
+    :cond_42
     const-string v3, "server-address-resolve-enable"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_44
+    if-eqz v3, :cond_43
 
     .line 137
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1733,14 +1732,14 @@
     goto/16 :goto_0
 
     .line 138
-    :cond_44
+    :cond_43
     const-string v3, "server-address-resolve-dns-ip"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_45
+    if-eqz v3, :cond_44
 
     .line 139
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->v2(Ljava/lang/String;)V
@@ -1748,14 +1747,14 @@
     goto/16 :goto_0
 
     .line 140
-    :cond_45
+    :cond_44
     const-string v3, "server-address-resolve-dns-domain"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_46
+    if-eqz v3, :cond_45
 
     .line 141
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->u2(Ljava/lang/String;)V
@@ -1763,14 +1762,14 @@
     goto/16 :goto_0
 
     .line 142
-    :cond_46
+    :cond_45
     const-string v3, "per-app-proxy-mode"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_47
+    if-eqz v3, :cond_46
 
     .line 143
     sget-object v3, Lit5;->X:Lk25;
@@ -1786,14 +1785,14 @@
     goto/16 :goto_0
 
     .line 144
-    :cond_47
+    :cond_46
     const-string v3, "per-app-proxy-list"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_48
+    if-eqz v3, :cond_47
 
     .line 145
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1809,14 +1808,14 @@
     goto/16 :goto_0
 
     .line 146
-    :cond_48
+    :cond_47
     const-string v3, "per-app-proxy-list-set"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_49
+    if-eqz v3, :cond_48
 
     .line 147
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1832,14 +1831,14 @@
     goto/16 :goto_0
 
     .line 148
-    :cond_49
+    :cond_48
     const-string v3, "per-app-proxy-list-invert"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_4a
+    if-eqz v3, :cond_49
 
     .line 149
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1855,14 +1854,14 @@
     goto/16 :goto_0
 
     .line 150
-    :cond_4a
+    :cond_49
     const-string v3, "mux-enable"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_4b
+    if-eqz v3, :cond_4a
 
     .line 151
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1882,7 +1881,7 @@
     goto/16 :goto_0
 
     .line 152
-    :cond_4b
+    :cond_4a
     const-string v3, "mux-tcp-connections"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
@@ -1891,7 +1890,7 @@
 
     const/16 v6, 0x400
 
-    if-eqz v3, :cond_4d
+    if-eqz v3, :cond_4c
 
     .line 153
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1903,52 +1902,7 @@
 
     move-result-object v3
 
-    if-eqz v3, :cond_4c
-
-    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
-
-    move-result v3
-
-    invoke-static {v3, v2, v6}, Lzq0;->q(III)I
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    goto :goto_1
-
-    :cond_4c
-    move-object v3, v1
-
-    .line 155
-    :goto_1
-    invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->T1(Ljava/lang/Integer;)V
-
-    goto/16 :goto_0
-
-    .line 156
-    :cond_4d
-    const-string v3, "mux-xudp-connections"
-
-    invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_4f
-
-    .line 157
-    sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
-
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 158
-    invoke-static {v5}, Ly28;->x(Ljava/lang/String;)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    if-eqz v3, :cond_4e
+    if-eqz v3, :cond_4b
 
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
 
@@ -1964,24 +1918,69 @@
 
     goto :goto_2
 
-    :cond_4e
+    :cond_4b
+    move-object v3, v1
+
+    .line 155
+    :goto_2
+    invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->T1(Ljava/lang/Integer;)V
+
+    goto/16 :goto_0
+
+    .line 156
+    :cond_4c
+    const-string v3, "mux-xudp-connections"
+
+    invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4e
+
+    .line 157
+    sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 158
+    invoke-static {v5}, Ly28;->x(Ljava/lang/String;)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_4d
+
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+
+    move-result v3
+
+    invoke-static {v3, v2, v6}, Lzq0;->q(III)I
+
+    move-result v3
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    goto :goto_3
+
+    :cond_4d
     move-object v3, v1
 
     .line 159
-    :goto_2
+    :goto_3
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->U1(Ljava/lang/Integer;)V
 
     goto/16 :goto_0
 
     .line 160
-    :cond_4f
+    :cond_4e
     const-string v3, "mux-quic"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_50
+    if-eqz v3, :cond_4f
 
     .line 161
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -1997,14 +1996,14 @@
     goto/16 :goto_0
 
     .line 162
-    :cond_50
+    :cond_4f
     const-string v3, "sniffing-enable"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_51
+    if-eqz v3, :cond_50
 
     .line 163
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2024,14 +2023,14 @@
     goto/16 :goto_0
 
     .line 164
-    :cond_51
+    :cond_50
     const-string v3, "preferred-ip-type"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_52
+    if-eqz v3, :cond_51
 
     .line 165
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2047,14 +2046,14 @@
     goto/16 :goto_0
 
     .line 166
-    :cond_52
+    :cond_51
     const-string v3, "subscriptions-collapse"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_53
+    if-eqz v3, :cond_52
 
     .line 167
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2074,14 +2073,14 @@
     goto/16 :goto_0
 
     .line 168
-    :cond_53
+    :cond_52
     const-string v3, "autoswitch-on-wifi"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_54
+    if-eqz v3, :cond_53
 
     .line 169
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2097,21 +2096,21 @@
     goto/16 :goto_0
 
     .line 170
-    :cond_54
+    :cond_53
     const-string v3, "autoswitch-on-wifi-timeout"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_59
+    if-eqz v3, :cond_58
 
     .line 171
     invoke-static {v5}, Ly28;->x(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v3
 
-    if-eqz v3, :cond_57
+    if-eqz v3, :cond_56
 
     .line 172
     invoke-virtual {v3}, Ljava/lang/Number;->intValue()I
@@ -2127,37 +2126,37 @@
     .line 175
     iget v5, v5, Lvm3;->Y:I
 
-    if-gt v4, v5, :cond_55
+    if-gt v4, v5, :cond_54
 
-    if-le v6, v4, :cond_56
+    if-le v6, v4, :cond_55
 
-    :cond_55
+    :cond_54
     move-object v3, v1
 
-    :cond_56
-    if-nez v3, :cond_58
+    :cond_55
+    if-nez v3, :cond_57
 
     .line 176
-    :cond_57
+    :cond_56
     invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v3
 
     .line 177
-    :cond_58
+    :cond_57
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->q1(Ljava/lang/Integer;)V
 
     goto/16 :goto_0
 
     .line 178
-    :cond_59
+    :cond_58
     const-string v3, "ping-result"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_5a
+    if-eqz v3, :cond_59
 
     .line 179
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2173,14 +2172,14 @@
     goto/16 :goto_0
 
     .line 180
-    :cond_5a
+    :cond_59
     const-string v3, "exclude-routes"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_5b
+    if-eqz v3, :cond_5a
 
     .line 181
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->w1(Ljava/lang/String;)V
@@ -2188,14 +2187,14 @@
     goto/16 :goto_0
 
     .line 182
-    :cond_5b
+    :cond_5a
     const-string v3, "exclude-routes-set"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_5c
+    if-eqz v3, :cond_5b
 
     .line 183
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->x1(Ljava/lang/String;)V
@@ -2203,14 +2202,14 @@
     goto/16 :goto_0
 
     .line 184
-    :cond_5c
+    :cond_5b
     const-string v3, "sub-info-color"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_5d
+    if-eqz v3, :cond_5c
 
     .line 185
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2226,14 +2225,14 @@
     goto/16 :goto_0
 
     .line 186
-    :cond_5d
+    :cond_5c
     const-string v3, "sub-info-text"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_60
+    if-eqz v3, :cond_5f
 
     .line 187
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -2243,7 +2242,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_5e
+    if-eqz v3, :cond_5d
 
     sget-object v3, Lx89;->a:Lx89;
 
@@ -2263,7 +2262,7 @@
 
     move-result-object v5
 
-    :cond_5e
+    :cond_5d
     const/16 v3, 0xc8
 
     .line 189
@@ -2284,25 +2283,25 @@
 
     move-result v4
 
-    if-gtz v4, :cond_5f
+    if-gtz v4, :cond_5e
 
     move-object v3, v1
 
     .line 191
-    :cond_5f
+    :cond_5e
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->J2(Ljava/lang/String;)V
 
     goto/16 :goto_0
 
     .line 192
-    :cond_60
+    :cond_5f
     const-string v3, "sub-info-button-text"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_63
+    if-eqz v3, :cond_62
 
     .line 193
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -2312,7 +2311,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_61
+    if-eqz v3, :cond_60
 
     sget-object v3, Lx89;->a:Lx89;
 
@@ -2332,7 +2331,7 @@
 
     move-result-object v5
 
-    :cond_61
+    :cond_60
     const/16 v3, 0x19
 
     .line 195
@@ -2353,25 +2352,25 @@
 
     move-result v4
 
-    if-gtz v4, :cond_62
+    if-gtz v4, :cond_61
 
     move-object v3, v1
 
     .line 197
-    :cond_62
+    :cond_61
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->H2(Ljava/lang/String;)V
 
     goto/16 :goto_0
 
     .line 198
-    :cond_63
+    :cond_62
     const-string v3, "sub-info-button-link"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_66
+    if-eqz v3, :cond_65
 
     .line 199
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -2381,7 +2380,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_64
+    if-eqz v3, :cond_63
 
     sget-object v3, Lx89;->a:Lx89;
 
@@ -2402,7 +2401,7 @@
     move-result-object v5
 
     .line 201
-    :cond_64
+    :cond_63
     invoke-static {v5}, Lr28;->n0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v3
@@ -2416,25 +2415,25 @@
 
     move-result v4
 
-    if-eqz v4, :cond_65
+    if-eqz v4, :cond_64
 
     move-object v3, v1
 
     .line 203
-    :cond_65
+    :cond_64
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->G2(Ljava/lang/String;)V
 
     goto/16 :goto_0
 
     .line 204
-    :cond_66
+    :cond_65
     const-string v3, "sub-expire"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_67
+    if-eqz v3, :cond_66
 
     .line 205
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2454,14 +2453,14 @@
     goto/16 :goto_0
 
     .line 206
-    :cond_67
+    :cond_66
     const-string v3, "sub-expire-button-link"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_68
+    if-eqz v3, :cond_67
 
     .line 207
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->F2(Ljava/lang/String;)V
@@ -2469,14 +2468,14 @@
     goto/16 :goto_0
 
     .line 208
-    :cond_68
+    :cond_67
     const-string v3, "subscriptions-expand-now"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_69
+    if-eqz v3, :cond_68
 
     .line 209
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2496,14 +2495,14 @@
     goto/16 :goto_0
 
     .line 210
-    :cond_69
+    :cond_68
     const-string v3, "subscription-pin"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_6a
+    if-eqz v3, :cond_69
 
     .line 211
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2523,14 +2522,14 @@
     goto/16 :goto_0
 
     .line 212
-    :cond_6a
+    :cond_69
     const-string v3, "dont-use-filter"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_6b
+    if-eqz v3, :cond_6a
 
     .line 213
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2550,14 +2549,14 @@
     goto/16 :goto_0
 
     .line 214
-    :cond_6b
+    :cond_6a
     const-string v3, "manual-block-user-agent"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_6c
+    if-eqz v3, :cond_6b
 
     .line 215
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2577,14 +2576,14 @@
     goto/16 :goto_0
 
     .line 216
-    :cond_6c
+    :cond_6b
     const-string v3, "subscriptions-sort-type"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-nez v3, :cond_89
+    if-nez v3, :cond_88
 
     .line 217
     const-string v3, "subscription-sort-type"
@@ -2593,7 +2592,7 @@
 
     move-result v3
 
-    if-nez v3, :cond_89
+    if-nez v3, :cond_88
 
     .line 218
     const-string v3, "dns-from-json-enable"
@@ -2602,7 +2601,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_6d
+    if-eqz v3, :cond_6c
 
     .line 219
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2622,14 +2621,14 @@
     goto/16 :goto_0
 
     .line 220
-    :cond_6d
+    :cond_6c
     const-string v3, "socks-auth-mode"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_6e
+    if-eqz v3, :cond_6d
 
     .line 221
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2645,14 +2644,14 @@
     goto/16 :goto_0
 
     .line 222
-    :cond_6e
+    :cond_6d
     const-string v3, "socks-auth-user"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_6f
+    if-eqz v3, :cond_6e
 
     .line 223
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->C2(Ljava/lang/String;)V
@@ -2660,14 +2659,14 @@
     goto/16 :goto_0
 
     .line 224
-    :cond_6f
+    :cond_6e
     const-string v3, "socks-auth-password"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_70
+    if-eqz v3, :cond_6f
 
     .line 225
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->B2(Ljava/lang/String;)V
@@ -2675,14 +2674,14 @@
     goto/16 :goto_0
 
     .line 226
-    :cond_70
+    :cond_6f
     const-string v3, "socks-port"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_70
 
     .line 227
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2698,14 +2697,14 @@
     goto/16 :goto_0
 
     .line 228
-    :cond_71
+    :cond_70
     const-string v3, "inbound-http-enable"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_71
 
     .line 229
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2725,14 +2724,14 @@
     goto/16 :goto_0
 
     .line 230
-    :cond_72
+    :cond_71
     const-string v3, "http-auth-mode"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_73
+    if-eqz v3, :cond_72
 
     .line 231
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2748,14 +2747,14 @@
     goto/16 :goto_0
 
     .line 232
-    :cond_73
+    :cond_72
     const-string v3, "http-auth-user"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_74
+    if-eqz v3, :cond_73
 
     .line 233
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->K1(Ljava/lang/String;)V
@@ -2763,14 +2762,14 @@
     goto/16 :goto_0
 
     .line 234
-    :cond_74
+    :cond_73
     const-string v3, "http-auth-password"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_75
+    if-eqz v3, :cond_74
 
     .line 235
     invoke-virtual {v0, v5}, Lsu/happ/proxyutility/dto/MetaParams;->J1(Ljava/lang/String;)V
@@ -2778,14 +2777,14 @@
     goto/16 :goto_0
 
     .line 236
-    :cond_75
+    :cond_74
     const-string v3, "http-port"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_76
+    if-eqz v3, :cond_75
 
     .line 237
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2801,14 +2800,14 @@
     goto/16 :goto_0
 
     .line 238
-    :cond_76
+    :cond_75
     const-string v3, "user-agent-geo-files"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_77
+    if-eqz v3, :cond_76
 
     .line 239
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2824,21 +2823,21 @@
     goto/16 :goto_0
 
     .line 240
-    :cond_77
+    :cond_76
     const-string v3, "subscription-request-timeout"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_7c
+    if-eqz v3, :cond_7b
 
     .line 241
     invoke-static {v5}, Ly28;->x(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v3
 
-    if-eqz v3, :cond_7a
+    if-eqz v3, :cond_79
 
     .line 242
     invoke-virtual {v3}, Ljava/lang/Number;->intValue()I
@@ -2854,37 +2853,37 @@
     .line 245
     iget v5, v5, Lvm3;->Y:I
 
-    if-gt v4, v5, :cond_78
+    if-gt v4, v5, :cond_77
 
-    if-le v6, v4, :cond_79
+    if-le v6, v4, :cond_78
 
-    :cond_78
+    :cond_77
     move-object v3, v1
 
-    :cond_79
-    if-nez v3, :cond_7b
+    :cond_78
+    if-nez v3, :cond_7a
 
     .line 246
-    :cond_7a
+    :cond_79
     invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v3
 
     .line 247
-    :cond_7b
+    :cond_7a
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->R2(Ljava/lang/Integer;)V
 
     goto/16 :goto_0
 
     .line 248
-    :cond_7c
+    :cond_7b
     const-string v3, "xray-tun-enable"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_7d
+    if-eqz v3, :cond_7c
 
     .line 249
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2904,14 +2903,14 @@
     goto/16 :goto_0
 
     .line 250
-    :cond_7d
+    :cond_7c
     const-string v3, "xray-tun-mtu"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_81
+    if-eqz v3, :cond_80
 
     .line 251
     invoke-static {v5}, Ly28;->x(Ljava/lang/String;)Ljava/lang/Integer;
@@ -2921,7 +2920,7 @@
     .line 252
     sget-object v4, Lfr;->a:Lxm3;
 
-    if-eqz v3, :cond_7f
+    if-eqz v3, :cond_7e
 
     .line 253
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
@@ -2931,36 +2930,36 @@
     .line 254
     iget v6, v4, Lvm3;->X:I
 
-    if-gt v6, v5, :cond_7e
+    if-gt v6, v5, :cond_7d
 
     .line 255
     iget v4, v4, Lvm3;->Y:I
 
-    if-gt v5, v4, :cond_7e
+    if-gt v5, v4, :cond_7d
 
     move v8, v9
 
-    :cond_7e
-    if-nez v8, :cond_80
+    :cond_7d
+    if-nez v8, :cond_7f
 
-    :cond_7f
+    :cond_7e
     move-object v3, v1
 
     .line 256
-    :cond_80
+    :cond_7f
     invoke-virtual {v0, v3}, Lsu/happ/proxyutility/dto/MetaParams;->b3(Ljava/lang/Integer;)V
 
     goto/16 :goto_0
 
     .line 257
-    :cond_81
+    :cond_80
     const-string v3, "block-bind-to-tunnel-enable"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_82
+    if-eqz v3, :cond_81
 
     .line 258
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -2980,14 +2979,14 @@
     goto/16 :goto_0
 
     .line 259
-    :cond_82
+    :cond_81
     const-string v3, "proxy-ping-mode"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_83
+    if-eqz v3, :cond_82
 
     .line 260
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -3003,14 +3002,14 @@
     goto/16 :goto_0
 
     .line 261
-    :cond_83
+    :cond_82
     const-string v3, "proxy-ping-timeout"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_84
+    if-eqz v3, :cond_83
 
     .line 262
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -3026,14 +3025,14 @@
     goto/16 :goto_0
 
     .line 263
-    :cond_84
+    :cond_83
     const-string v3, "use-okhttp-legacy"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_85
+    if-eqz v3, :cond_84
 
     .line 264
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -3053,14 +3052,14 @@
     goto/16 :goto_0
 
     .line 265
-    :cond_85
+    :cond_84
     const-string v3, "fallback-url"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_88
+    if-eqz v3, :cond_87
 
     .line 266
     sget-object v3, Lsu/happ/proxyutility/dto/MetaParams;->Companion:Lsu/happ/proxyutility/dto/MetaParams$Companion;
@@ -3071,7 +3070,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_86
+    if-eqz v3, :cond_85
 
     invoke-virtual {v0}, Lsu/happ/proxyutility/dto/MetaParams;->A0()Lsu/happ/proxyutility/dto/MetaParams$ResetInfo;
 
@@ -3085,17 +3084,17 @@
     goto/16 :goto_0
 
     .line 268
-    :cond_86
+    :cond_85
     invoke-virtual {v0}, Lsu/happ/proxyutility/dto/MetaParams;->A0()Lsu/happ/proxyutility/dto/MetaParams$ResetInfo;
 
     move-result-object v3
 
-    if-eqz v3, :cond_87
+    if-eqz v3, :cond_86
 
     .line 269
     invoke-virtual {v3, v8}, Lsu/happ/proxyutility/dto/MetaParams$ResetInfo;->t(Z)V
 
-    :cond_87
+    :cond_86
     const/4 v3, 0x4
 
     .line 270
@@ -3108,7 +3107,7 @@
     goto/16 :goto_0
 
     .line 271
-    :cond_88
+    :cond_87
     const-string v3, "reset"
 
     invoke-static {v4, v3}, Ly28;->o(Ljava/lang/String;Ljava/lang/String;)Z
@@ -3137,7 +3136,7 @@
     goto/16 :goto_0
 
     .line 273
-    :cond_89
+    :cond_88
     sget-object v3, Lsu/happ/proxyutility/dto/enums/SubscriptionSortType;->Companion:Lsu/happ/proxyutility/dto/enums/SubscriptionSortType$Companion;
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -3159,11 +3158,11 @@
     .line 275
     instance-of v4, v3, Ljava/lang/InterruptedException;
 
-    if-nez v4, :cond_8a
+    if-nez v4, :cond_89
 
     instance-of v4, v3, Ljava/util/concurrent/CancellationException;
 
-    if-nez v4, :cond_8a
+    if-nez v4, :cond_89
 
     .line 276
     invoke-static {v3}, Lk43;->l(Ljava/lang/Throwable;)Lju6;
@@ -3171,10 +3170,10 @@
     goto/16 :goto_0
 
     .line 277
-    :cond_8a
+    :cond_89
     throw v3
 
-    :cond_8b
+    :cond_8a
     return-object v0
 .end method
 

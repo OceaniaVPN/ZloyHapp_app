@@ -1305,7 +1305,7 @@
 
     .line 21
     .line 22
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_6
 
     .line 23
     .line 24
@@ -1453,13 +1453,12 @@
     .line 96
     .line 97
     :cond_5
-    # Legacy hide_settings state is intentionally ignored.
-    goto :cond_6
+    goto :goto_0
 
     .line 106
     .line 107
     .line 108
-    :cond_6
+    :goto_0
     invoke-virtual {p3, v1}, Landroid/os/BaseBundle;->containsKey(Ljava/lang/String;)Z
 
     .line 109
@@ -1468,7 +1467,7 @@
     move-result p3
 
     .line 112
-    if-eqz p3, :cond_15
+    if-eqz p3, :cond_14
 
     .line 113
     .line 114
@@ -1480,12 +1479,12 @@
     return-void
 
     .line 118
-    :cond_7
+    :cond_6
     instance-of v0, p1, Lad8;
 
     .line 119
     .line 120
-    if-eqz v0, :cond_13
+    if-eqz v0, :cond_12
 
     .line 121
     .line 122
@@ -1526,7 +1525,7 @@
     move-result v0
 
     .line 141
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_7
 
     .line 142
     .line 143
@@ -1535,7 +1534,7 @@
     .line 144
     .line 145
     .line 146
-    :cond_8
+    :cond_7
     const-string v0, "collapse"
 
     .line 147
@@ -1548,7 +1547,7 @@
     move-result v0
 
     .line 152
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_8
 
     .line 153
     .line 154
@@ -1557,7 +1556,7 @@
     .line 155
     .line 156
     .line 157
-    :cond_9
+    :cond_8
     const-string v0, "action_menu"
 
     .line 158
@@ -1570,7 +1569,7 @@
     move-result v0
 
     .line 163
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_9
 
     .line 164
     .line 165
@@ -1579,7 +1578,7 @@
     .line 166
     .line 167
     .line 168
-    :cond_a
+    :cond_9
     const-string v0, "title"
 
     .line 169
@@ -1592,7 +1591,7 @@
     move-result v0
 
     .line 174
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_a
 
     .line 175
     .line 176
@@ -1601,7 +1600,7 @@
     .line 177
     .line 178
     .line 179
-    :cond_b
+    :cond_a
     const-string v0, "description"
 
     .line 180
@@ -1614,7 +1613,7 @@
     move-result v0
 
     .line 185
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     .line 186
     .line 187
@@ -1623,7 +1622,7 @@
     .line 188
     .line 189
     .line 190
-    :cond_c
+    :cond_b
     const-string v0, "ping"
 
     .line 191
@@ -1636,7 +1635,7 @@
     move-result v0
 
     .line 196
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_c
 
     .line 197
     .line 198
@@ -1645,7 +1644,7 @@
     .line 199
     .line 200
     .line 201
-    :cond_d
+    :cond_c
     const-string v0, "pin"
 
     .line 202
@@ -1658,7 +1657,7 @@
     move-result v0
 
     .line 207
-    if-eqz v0, :cond_e
+    if-eqz v0, :cond_d
 
     .line 208
     .line 209
@@ -1667,7 +1666,7 @@
     .line 210
     .line 211
     .line 212
-    :cond_e
+    :cond_d
     const-string v0, "expand"
 
     .line 213
@@ -1680,7 +1679,7 @@
     move-result v0
 
     .line 218
-    if-eqz v0, :cond_f
+    if-eqz v0, :cond_e
 
     .line 219
     .line 220
@@ -1689,7 +1688,7 @@
     .line 221
     .line 222
     .line 223
-    :cond_f
+    :cond_e
     const-string v0, "check"
 
     .line 224
@@ -1702,7 +1701,7 @@
     move-result v0
 
     .line 229
-    if-eqz v0, :cond_10
+    if-eqz v0, :cond_f
 
     .line 230
     .line 231
@@ -1711,7 +1710,7 @@
     .line 232
     .line 233
     .line 234
-    :cond_10
+    :cond_f
     const-string v0, "extra"
 
     .line 235
@@ -1724,7 +1723,7 @@
     move-result v0
 
     .line 240
-    if-eqz v0, :cond_11
+    if-eqz v0, :cond_10
 
     .line 241
     .line 242
@@ -1733,7 +1732,7 @@
     .line 243
     .line 244
     .line 245
-    :cond_11
+    :cond_10
     const-string v0, "import"
 
     .line 246
@@ -1746,7 +1745,7 @@
     move-result v0
 
     .line 251
-    if-eqz v0, :cond_12
+    if-eqz v0, :cond_11
 
     .line 252
     .line 253
@@ -1755,7 +1754,7 @@
     .line 254
     .line 255
     .line 256
-    :cond_12
+    :cond_11
     const-string v0, "meta_params"
 
     .line 257
@@ -1768,7 +1767,7 @@
     move-result p3
 
     .line 262
-    if-eqz p3, :cond_15
+    if-eqz p3, :cond_14
 
     .line 263
     .line 264
@@ -1785,12 +1784,12 @@
     return-void
 
     .line 271
-    :cond_13
+    :cond_12
     instance-of v0, p1, Lxc8;
 
     .line 272
     .line 273
-    if-eqz v0, :cond_15
+    if-eqz v0, :cond_14
 
     .line 274
     .line 275
@@ -1859,7 +1858,7 @@
     move-result p2
 
     .line 308
-    if-eqz p2, :cond_14
+    if-eqz p2, :cond_13
 
     .line 309
     .line 310
@@ -1868,7 +1867,7 @@
     .line 311
     .line 312
     .line 313
-    :cond_14
+    :cond_13
     invoke-virtual {p3, v1}, Landroid/os/BaseBundle;->containsKey(Ljava/lang/String;)Z
 
     .line 314
@@ -1877,7 +1876,7 @@
     move-result p2
 
     .line 317
-    if-eqz p2, :cond_15
+    if-eqz p2, :cond_14
 
     .line 318
     .line 319
@@ -1886,7 +1885,7 @@
     .line 320
     .line 321
     .line 322
-    :cond_15
+    :cond_14
     return-void
     .line 323
     .line 324

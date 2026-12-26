@@ -1161,13 +1161,13 @@
     move-result p0
 
     .line 205
-    # Do not persist the removed hide_settings switch.
-    goto :cond_7
+    goto :goto_2
 
     .line 210
     .line 211
     .line 212
     :cond_7
+    :goto_2
     iget-boolean p0, p1, Lqc8;->c:Z
 
     .line 213
@@ -1209,7 +1209,7 @@
     .line 231
     .line 232
     .line 233
-    goto/16 :goto_6
+    goto/16 :goto_7
 
     .line 234
     .line 235
@@ -1402,14 +1402,14 @@
     move-result-object v6
 
     .line 328
-    goto :goto_2
+    goto :goto_3
 
     .line 329
     :cond_c
     move-object v6, v4
 
     .line 330
-    :goto_2
+    :goto_3
     filled-new-array {v6}, [Ljava/lang/Object;
 
     .line 331
@@ -1438,14 +1438,14 @@
     move-result-object v9
 
     .line 344
-    goto :goto_3
+    goto :goto_4
 
     .line 345
     :cond_d
     move-object v9, v4
 
     .line 346
-    :goto_3
+    :goto_4
     filled-new-array {v9}, [Ljava/lang/Object;
 
     .line 347
@@ -1873,14 +1873,14 @@
     move-result-object p0
 
     .line 560
-    goto :goto_4
+    goto :goto_5
 
     .line 561
     :cond_15
     move-object p0, v4
 
     .line 562
-    :goto_4
+    :goto_5
     filled-new-array {p0}, [Ljava/lang/Object;
 
     .line 563
@@ -1909,14 +1909,14 @@
     move-result-object v1
 
     .line 576
-    goto :goto_5
+    goto :goto_6
 
     .line 577
     :cond_16
     move-object v1, v4
 
     .line 578
-    :goto_5
+    :goto_6
     filled-new-array {v1}, [Ljava/lang/Object;
 
     .line 579
@@ -1988,7 +1988,7 @@
     .line 612
     .line 613
     .line 614
-    goto :goto_6
+    goto :goto_7
 
     .line 615
     :cond_18
@@ -2088,7 +2088,7 @@
     .line 662
     .line 663
     :cond_1a
-    :goto_6
+    :goto_7
     invoke-virtual {v0}, Landroid/os/BaseBundle;->isEmpty()Z
 
     .line 664

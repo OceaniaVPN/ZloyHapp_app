@@ -165,7 +165,7 @@
     <string name="dialog_subscription_edit_title">编辑订阅</string>
     <string name="dialog_subscription_edit_title_and_url">标题和URL</string>
     <string name="dialog_subscription_encrypted">加密订阅</string>
-    <string name="dialog_subscription_hide_settings"></string>
+    <string name="dialog_subscription_hide_settings" />
     <string name="dialog_subscription_update_msg_certificate">证书错误</string>
     <string name="dialog_subscription_update_msg_check_update">更新和检查</string>
     <string name="dialog_subscription_update_msg_connection_error">连接错误</string>
@@ -181,7 +181,7 @@
     <string name="dialog_subscription_update_msg_restricted_access_mf">订阅管理员已限制访问。请联系技术支持!</string>
     <string name="dialog_subscription_update_msg_time_out">请求超时</string>
     <string name="dialog_subscription_update_msg_update">更新中…</string>
-    <string name="dialog_subscription_warning_hide_settings"></string>
+    <string name="dialog_subscription_warning_hide_settings" />
     <string name="done">完成</string>
     <string name="downloading_status">下载中：%d%%</string>
     <string name="downloading_status_unknown">正在下载…</string>

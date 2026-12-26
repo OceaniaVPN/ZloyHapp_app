@@ -6309,8 +6309,6 @@
     const/4 v0, 0x1
 
     .line 99
-    # Always keep URL/JSON/QR viewing actions available. F() remains
-    # reserved for editing protected subscription URLs, not for viewing/export.
     if-eqz p1, :cond_0
 
     :cond_0
@@ -6318,7 +6316,51 @@
 
     .line 108
     .line 109
-    if-eq p2, p1, :cond_2
+    if-eq p2, p1, :cond_copy_json
+    goto :cond_protocol
+
+    :cond_copy_json
+    const/4 v2, 0x1
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    new-instance v2, Lu19;
+
+    sget v3, Lid6;->icon_link:I
+
+    sget v4, Lnc6;->colorShareBg:I
+
+    sget v5, Lqe6;->logcat_copy:I
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    new-instance v6, Lbv4;
+
+    const/4 v7, 0x3
+
+    invoke-direct {v6, p0, v7}, Lbv4;-><init>(Ldv4;B)V
+
+    const/16 v7, 0x10
+
+    invoke-direct/range {v2 .. v7}, Lu19;-><init>(IILjava/lang/Integer;Lv19;I)V
+
+    filled-new-array {v2}, [Lu19;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lw24;->O([Ljava/lang/Object;)Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    invoke-interface {p3, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :cond_2
+
+    :cond_protocol
 
     .line 110
     .line 111

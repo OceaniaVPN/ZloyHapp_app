@@ -2675,7 +2675,7 @@
     move-result v1
 
     .line 9
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     .line 10
     .line 11
@@ -2756,9 +2756,8 @@
     const/4 v5, 0x1
 
     .line 48
-    if-ne v3, v4, :cond_2
+    if-ne v3, v4, :cond_3
 
-    # Ping optimization: reuse an Xray config already attached to this server.
     invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerCache;->c()Lsu/happ/proxyutility/dto/ServerConfig;
 
     move-result-object v6
@@ -2767,7 +2766,7 @@
 
     move-result-object v6
 
-    if-nez v6, :ping_full_config_present
+    if-nez v6, :cond_2
 
     .line 49
     .line 50
@@ -2813,13 +2812,13 @@
     .line 70
     goto :goto_1
 
-    :ping_full_config_present
+    :cond_2
     const/4 v3, 0x1
 
     goto :goto_1
 
     .line 71
-    :cond_2
+    :cond_3
     move v3, v5
 
     .line 72
@@ -2841,7 +2840,7 @@
     .line 79
     .line 80
     .line 81
-    :cond_3
+    :cond_4
     invoke-virtual {v4}, Lnx7;->getValue()Ljava/lang/Object;
 
     .line 82
@@ -2954,7 +2953,7 @@
     move-result v6
 
     .line 135
-    if-eqz v6, :cond_3
+    if-eqz v6, :cond_4
 
     .line 136
     .line 137
@@ -2983,10 +2982,10 @@
     .line 148
     .line 149
     .line 150
-    goto :goto_0
+    goto/16 :goto_0
 
     .line 151
-    :cond_4
+    :cond_5
     return-void
     .line 152
     .line 153
@@ -7992,6 +7991,7 @@
     .line 796
     .line 797
     return-void
+
     .line 798
     .line 799
     .line 800
@@ -8858,8 +8858,6 @@
     .line 1661
     .line 1662
     .line 1663
-    move-object/from16 v0, p0
-    invoke-static {v0}, Lsu/happ/proxyutility/feature/parser/SubscriptionParser;->onAllSubscriptionsLoaded(Lsu/happ/proxyutility/feature/main/MainViewModel;)V
 .end method
 
 .method public final D()V
@@ -21997,8 +21995,9 @@
     .line 184
     :cond_a
     move-object/from16 v2, p0
+
     move-object/from16 v3, p1
-    invoke-static {v2, v3}, Lsu/happ/proxyutility/feature/parser/SubscriptionParser;->onSubscriptionUpdated(Lsu/happ/proxyutility/feature/main/MainViewModel;Ljava/lang/String;)V
+
     sget-object v0, Lx29;->a:Lx29;
 
     .line 185

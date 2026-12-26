@@ -454,7 +454,6 @@
     .line 22
     const/4 p7, 0x0
 
-
     .line 23
     .line 24
     iput-boolean p8, p0, Lsu/happ/proxyutility/dto/SubscriptionItem;->encrypted:Z
@@ -3873,16 +3872,21 @@
 .method public final F()Z
     .locals 1
 
-    # Only encrypted subscription modes may restrict server editing.
     iget-boolean v0, p0, Lsu/happ/proxyutility/dto/SubscriptionItem;->encrypted:Z
-    if-nez v0, :restricted
+
+    if-nez v0, :cond_0
+
     iget-boolean v0, p0, Lsu/happ/proxyutility/dto/SubscriptionItem;->encryptedUrl:Z
-    if-nez v0, :restricted
+
+    if-nez v0, :cond_0
+
     const/4 v0, 0x0
+
     return v0
 
-    :restricted
+    :cond_0
     const/4 v0, 0x1
+
     return v0
 .end method
 
@@ -10861,7 +10865,7 @@
 
 .method public final l0(Z)V
     .locals 0
-    # Legacy setter retained only for binary compatibility; flag is ignored.
+
     return-void
 .end method
 

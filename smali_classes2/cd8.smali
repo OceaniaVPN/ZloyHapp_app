@@ -807,7 +807,6 @@
 
     .line 79
     .line 80
-    # Always expose the server-details/edit chevron, regardless of hide-settings.
     const/4 v5, 0x0
 
     .line 84

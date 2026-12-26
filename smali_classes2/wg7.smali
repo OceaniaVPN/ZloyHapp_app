@@ -3250,10 +3250,15 @@
     .line 72
     .line 73
     invoke-virtual {p2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+
     move-result-object p0
+
     if-eqz p0, :cond_2
+
     invoke-virtual {p0}, Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;->e()Ljava/lang/String;
+
     move-result-object p0
+
     goto :goto_1
 
     .line 99
@@ -3398,10 +3403,15 @@
 
     .line 165
     invoke-virtual {p2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+
     move-result-object p1
+
     if-eqz p1, :cond_6
+
     invoke-virtual {p1}, Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;->j()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean$StreamSettingsBean;
+
     move-result-object p1
+
     goto :goto_3
 
     .line 190
@@ -3411,9 +3421,13 @@
     .line 191
     :goto_3
     invoke-virtual {p2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+
     move-result-object p2
+
     if-eqz p2, :cond_7
+
     invoke-virtual {p2}, Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;->e()Ljava/lang/String;
+
     move-result-object p2
 
     .line 215

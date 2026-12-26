@@ -166,7 +166,7 @@
     <string name="dialog_subscription_edit_title">ویرایش اشتراک</string>
     <string name="dialog_subscription_edit_title_and_url">عنوان و URL</string>
     <string name="dialog_subscription_encrypted">اشتراک رمزگذاری‌شده</string>
-    <string name="dialog_subscription_hide_settings"></string>
+    <string name="dialog_subscription_hide_settings" />
     <string name="dialog_subscription_update_msg_certificate">خطای گواهینامه</string>
     <string name="dialog_subscription_update_msg_check_update">به‌روزرسانی و بررسی</string>
     <string name="dialog_subscription_update_msg_connection_error">خطای اتصال</string>
@@ -182,7 +182,7 @@
     <string name="dialog_subscription_update_msg_restricted_access_mf">مدیر اشتراک دسترسی را محدود کرده است. لطفاً با پشتیبانی فنی تماس بگیرید!</string>
     <string name="dialog_subscription_update_msg_time_out">درخواست منقضی شد</string>
     <string name="dialog_subscription_update_msg_update">در حال به‌روزرسانی...</string>
-    <string name="dialog_subscription_warning_hide_settings"></string>
+    <string name="dialog_subscription_warning_hide_settings" />
     <string name="done">انجام شد</string>
     <string name="downloading_status">در حال دانلود: %d%%</string>
     <string name="downloading_status_unknown">در حال دانلود…</string>

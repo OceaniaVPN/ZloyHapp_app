@@ -202,7 +202,7 @@
 
 # virtual methods
 .method public final b(I)V
-    .locals 6
+    .locals 8
 
     .line 1
     iget-byte v0, p0, Lbv4;->X:B
@@ -230,6 +230,7 @@
     .line 12
     packed-switch v0, :pswitch_data_0
 
+    :pswitch_default
     .line 13
     .line 14
     .line 15
@@ -603,6 +604,62 @@
     return-void
 
     .line 188
+    :pswitch_2
+    iget-object v0, p0, Ldv4;->o:Led8;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()V
+
+    invoke-virtual {v0, p1}, Led8;->h(I)Lqc8;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_copy_format_end
+
+    iget-object v2, v1, Lqc8;->a:Lsu/happ/proxyutility/dto/ServerCache;
+
+    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerCache;->d()Ljava/lang/String;
+
+    move-result-object v2
+
+    iget-object v3, v0, Led8;->l:Lsu/happ/proxyutility/feature/main/MainActivity;
+
+    if-eqz v3, :cond_copy_format_end
+
+    new-instance v4, Landroid/app/AlertDialog$Builder;
+
+    invoke-direct {v4, v3}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
+
+    const-string v5, "Копировать как"
+
+    invoke-virtual {v4, v5}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+
+    const/4 v5, 0x2
+
+    new-array v5, v5, [Ljava/lang/CharSequence;
+
+    const-string v6, "JSON"
+
+    const/4 v7, 0x0
+
+    aput-object v6, v5, v7
+
+    const-string v6, "URI"
+
+    const/4 v7, 0x1
+
+    aput-object v6, v5, v7
+
+    new-instance v6, Lsu/happ/proxyutility/feature/main/CopyFormatDialogListener;
+
+    invoke-direct {v6, p0, p1}, Lsu/happ/proxyutility/feature/main/CopyFormatDialogListener;-><init>(Ldv4;I)V
+
+    invoke-virtual {v4, v5, v6}, Landroid/app/AlertDialog$Builder;->setItems([Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+
+    invoke-virtual {v4}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
+
+    :cond_copy_format_end
+    return-void
+
     :pswitch_1
     iget-object p0, p0, Ldv4;->o:Led8;
 
@@ -696,6 +753,8 @@
     .packed-switch 0x0
         :pswitch_1
         :pswitch_0
+        :pswitch_default
+        :pswitch_2
     .end packed-switch
     .line 232
     .line 233

@@ -45,6 +45,9 @@
     const/4 v4, 0x0
     invoke-virtual {v3, v4}, Lsu/happ/proxyutility/feature/parser/ParserSettingsClickListener;->onClick(Landroid/view/View;)V
 
+    # Restore the boolean value after v0 was reused for the toast message.
+    const/4 v0, 0x0
+
     :save_state
     const-string v2, "zloyhapp_parser"
     const/4 v3, 0x0

@@ -1711,7 +1711,7 @@
     move-result v2
 
     .line 232
-    goto/16 :hide_settings_removed
+    goto/16 :goto_2
 
     .line 233
     .line 234
@@ -1821,8 +1821,7 @@
     .line 284
     .line 285
     .line 286
-    :hide_settings_removed
-
+    :goto_2
     sget v2, Lqe6;->dialog_subscription_edit_allow_insecure:I
 
     .line 287
@@ -1915,10 +1914,9 @@
     .line 328
     .line 329
     .line 330
-    goto :goto_2
+    goto :goto_3
 
     .line 331
-    :cond_c
     move-object/from16 v16, v1
 
     .line 332
@@ -1928,7 +1926,7 @@
     .line 334
     .line 335
     .line 336
-    :goto_2
+    :goto_3
     return-object v6
 
     .line 337
@@ -2030,14 +2028,14 @@
 
     .line 384
     .line 385
-    if-eq v9, v2, :cond_d
+    if-eq v9, v2, :cond_c
 
     .line 386
     .line 387
     move v4, v5
 
     .line 388
-    :cond_d
+    :cond_c
     and-int/2addr v7, v5
 
     .line 389
@@ -2049,7 +2047,7 @@
     move-result v2
 
     .line 393
-    if-eqz v2, :cond_12
+    if-eqz v2, :cond_11
 
     .line 394
     .line 395
@@ -2085,15 +2083,15 @@
     move-result-object v4
 
     .line 411
-    if-nez v2, :cond_e
+    if-nez v2, :cond_d
 
     .line 412
     .line 413
-    if-ne v4, v3, :cond_f
+    if-ne v4, v3, :cond_e
 
     .line 414
     .line 415
-    :cond_e
+    :cond_d
     new-instance v4, Ld62;
 
     .line 416
@@ -2112,7 +2110,7 @@
     .line 423
     .line 424
     .line 425
-    :cond_f
+    :cond_e
     move-object v11, v4
 
     .line 426
@@ -2178,15 +2176,15 @@
     move-result-object v2
 
     .line 456
-    if-nez v0, :cond_10
+    if-nez v0, :cond_f
 
     .line 457
     .line 458
-    if-ne v2, v3, :cond_11
+    if-ne v2, v3, :cond_10
 
     .line 459
     .line 460
-    :cond_10
+    :cond_f
     new-instance v2, Ld62;
 
     .line 461
@@ -2205,7 +2203,7 @@
     .line 468
     .line 469
     .line 470
-    :cond_11
+    :cond_10
     move-object v11, v2
 
     .line 471
@@ -2239,10 +2237,10 @@
     .line 483
     .line 484
     .line 485
-    goto :goto_3
+    goto :goto_4
 
     .line 486
-    :cond_12
+    :cond_11
     move-object/from16 v16, v1
 
     .line 487
@@ -2252,7 +2250,7 @@
     .line 489
     .line 490
     .line 491
-    :goto_3
+    :goto_4
     return-object v6
 
     .line 492

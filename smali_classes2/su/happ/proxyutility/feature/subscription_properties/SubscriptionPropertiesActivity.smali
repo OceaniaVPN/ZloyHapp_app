@@ -263,8 +263,6 @@
     .line 57
     invoke-static {p0, v0}, La21;->a(Landroidx/activity/ComponentActivity;Lo21;)V
 
-    invoke-static {p0}, Lsu/happ/proxyutility/feature/parser/ParserSubscriptionSettingsUi;->attachLater(Landroid/app/Activity;)V
-
     .line 58
     .line 59
     .line 60
