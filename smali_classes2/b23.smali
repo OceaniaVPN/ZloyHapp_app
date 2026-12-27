@@ -2937,7 +2937,7 @@
 .end method
 
 .method public static k(Ljava/lang/String;)Ljava/lang/String;
-    .locals 2
+    .locals 4
 
     .line 1
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -3020,85 +3020,65 @@
     :cond_0
     invoke-virtual {p0}, Lsu/happ/proxyutility/dto/ServerConfig;->c()Lsu/happ/proxyutility/dto/enums/EConfigType;
 
-    .line 40
-    .line 41
-    .line 42
     move-result-object v0
 
-    .line 43
+    # CUSTOM has no direct scheme serializer. Resolve the first supported
+    # proxy outbound from fullConfig and select its normal protocol serializer.
+    sget-object v3, Lsu/happ/proxyutility/dto/enums/EConfigType;->CUSTOM:Lsu/happ/proxyutility/dto/enums/EConfigType;
+
+    if-ne v0, v3, :cond_config_type_ready
+
+    invoke-virtual {p0}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_1
+
+    invoke-virtual {v3}, Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;->e()Ljava/lang/String;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_1
+
+    invoke-static {v3}, Lsu/happ/proxyutility/dto/enums/EConfigType;->valueOf(Ljava/lang/String;)Lsu/happ/proxyutility/dto/enums/EConfigType;
+
+    move-result-object v0
+
+    :cond_config_type_ready
     invoke-virtual {v0}, Lsu/happ/proxyutility/dto/enums/EConfigType;->b()Ljava/lang/String;
 
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v0
-
-    .line 47
-    sget-object v1, Lzg7;->a:Ldm6;
-
-    .line 48
-    .line 49
-    invoke-virtual {p0}, Lsu/happ/proxyutility/dto/ServerConfig;->c()Lsu/happ/proxyutility/dto/enums/EConfigType;
-
-    .line 50
-    .line 51
-    .line 52
     move-result-object v1
 
-    .line 53
-    invoke-static {v1}, Lyg7;->a(Lsu/happ/proxyutility/dto/enums/EConfigType;)Lzg7;
+    invoke-static {v0}, Lyg7;->a(Lsu/happ/proxyutility/dto/enums/EConfigType;)Lzg7;
 
-    .line 54
-    .line 55
-    .line 56
-    move-result-object v1
+    move-result-object v2
 
-    .line 57
-    if-eqz v1, :cond_1
+    if-eqz v2, :cond_1
 
-    .line 58
-    .line 59
-    invoke-virtual {v1, p0}, Lzg7;->f(Lsu/happ/proxyutility/dto/ServerConfig;)Ljava/lang/String;
+    invoke-virtual {v2, p0}, Lzg7;->f(Lsu/happ/proxyutility/dto/ServerConfig;)Ljava/lang/String;
 
-    .line 60
-    .line 61
-    .line 62
     move-result-object p0
 
-    .line 63
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    .line 64
-    .line 65
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    move-result v3
 
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-nez v3, :cond_1
 
-    .line 69
-    .line 70
-    .line 71
-    const-string v0, "://"
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    .line 72
-    .line 73
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 74
-    .line 75
-    .line 76
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v1, "://"
 
-    .line 80
-    .line 81
-    .line 82
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     move-result-object p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0

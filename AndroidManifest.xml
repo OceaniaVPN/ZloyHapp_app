@@ -116,6 +116,9 @@
         android:extractNativeLibs="true"
         android:usesCleartextTraffic="true"
         android:appComponentFactory="androidx.core.app.CoreComponentFactory">
+        <meta-data
+            android:name="mod.author"
+            android:value="@free_vpn123456" />
         <activity
             android:theme="@style/AppTheme.NoActionBar"
             android:name="su.happ.proxyutility.feature.main.MainActivity"

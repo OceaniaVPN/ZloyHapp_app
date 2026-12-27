@@ -6114,7 +6114,7 @@
 
 # virtual methods
 .method public final g(Landroidx/recyclerview/widget/l;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)V
-    .locals 9
+    .locals 10
 
     .line 1
     const/4 v0, 0x0
@@ -6320,19 +6320,58 @@
     goto :cond_protocol
 
     :cond_copy_json
+
+    # MOD AUTHOR: @free_vpn123456 — add the standard submenu trigger for CUSTOM configurations.
+    # Without a key-0 trigger, the key-1 URI/JSON actions cannot be opened from the swipe menu.
+    const/4 v2, 0x0
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-interface {p3, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/List;
+
+    if-eqz p1, :cond_custom_parent_done
+
+    sget v2, Lid6;->icon_share:I
+
+    sget v3, Lnc6;->colorShareBg:I
+
+    new-instance v5, Lbr1;
+
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Lu19;
+
+    const/4 v4, 0x0
+
+    const/16 v6, 0xc
+
+    invoke-direct/range {v1 .. v6}, Lu19;-><init>(IILjava/lang/Integer;Lv19;I)V
+
+    invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    :cond_custom_parent_done
+
+    # Enter the submenu on the same key used by the regular URI/JSON menu.
     const/4 v2, 0x1
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
+    # URI action: same mode used by CopyFormatDialogListener for the URI choice.
     new-instance v2, Lu19;
 
     sget v3, Lid6;->icon_link:I
 
     sget v4, Lnc6;->colorShareBg:I
 
-    sget v5, Lqe6;->logcat_copy:I
+    sget v5, Lqe6;->share_clipboard:I
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -6340,7 +6379,7 @@
 
     new-instance v6, Lbv4;
 
-    const/4 v7, 0x3
+    const/4 v7, 0x1
 
     invoke-direct {v6, p0, v7}, Lbv4;-><init>(Ldv4;B)V
 
@@ -6348,7 +6387,30 @@
 
     invoke-direct/range {v2 .. v7}, Lu19;-><init>(IILjava/lang/Integer;Lv19;I)V
 
-    filled-new-array {v2}, [Lu19;
+    # JSON action: same mode used by CopyFormatDialogListener for the JSON choice.
+    new-instance v3, Lu19;
+
+    sget v4, Lid6;->icon_json:I
+
+    sget v5, Lnc6;->colorShareBg:I
+
+    sget v6, Lqe6;->share_json:I
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    new-instance v7, Lbv4;
+
+    const/4 v8, 0x2
+
+    invoke-direct {v7, p0, v8}, Lbv4;-><init>(Ldv4;B)V
+
+    const/16 v8, 0x10
+
+    invoke-direct/range {v3 .. v8}, Lu19;-><init>(IILjava/lang/Integer;Lv19;I)V
+
+    filled-new-array {v2, v3}, [Lu19;
 
     move-result-object v2
 
@@ -6553,9 +6615,8 @@
     .line 207
     invoke-direct/range {v3 .. v8}, Lu19;-><init>(IILjava/lang/Integer;Lv19;I)V
 
-    .line 208
-    .line 209
-    .line 210
+    # MOD AUTHOR: @free_vpn123456 — no redundant generic Copy action.
+
     filled-new-array {v1, v2, v3}, [Lu19;
 
     .line 211

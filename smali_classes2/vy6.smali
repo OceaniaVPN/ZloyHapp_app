@@ -2898,7 +2898,7 @@
     const/4 v5, 0x1
 
     .line 1086
-    const/4 v6, 0x1
+    const/4 v6, 0x0
 
     .line 1087
     const/4 v8, 0x0

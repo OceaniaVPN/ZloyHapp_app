@@ -23124,6 +23124,9 @@
     .line 518
     invoke-virtual {v1, v7}, Landroidx/appcompat/app/AppCompatActivity;->setContentView(Landroid/view/View;)V
 
+    # MOD AUTHOR: @free_vpn123456 — isolate startup credit from MainActivity registers.
+    invoke-static {v1}, Lsu/happ/proxyutility/feature/main/StartupCredit;->show(Landroid/app/Activity;)V
+
     .line 519
     .line 520
     .line 521
