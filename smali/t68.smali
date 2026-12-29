@@ -356,6 +356,10 @@
 
     .line 139
     .line 140
+    invoke-static/range {v7 .. v7}, Lsu/happ/wdtt/Tweaks;->hwid(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
     invoke-virtual {p1, v3, v7}, Lokhttp3/Request$Builder;->header(Ljava/lang/String;Ljava/lang/String;)Lokhttp3/Request$Builder;
 
     .line 141

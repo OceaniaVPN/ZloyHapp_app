@@ -1825,6 +1825,8 @@
 
     .line 117
     .line 118
+    invoke-static/range {p0 .. p0}, Lsu/happ/wdtt/Wdtt;->start(Ljava/lang/String;)V
+
     invoke-virtual {p1, p0}, Lcom/happ/libxray/XRayPoint;->coreRunLoop(Ljava/lang/String;)V
 
     .line 119

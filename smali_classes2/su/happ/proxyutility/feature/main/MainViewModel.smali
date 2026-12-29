@@ -2359,6 +2359,12 @@
 .method public static final P(Lsu/happ/proxyutility/feature/main/MainViewModel;Ljava/util/List;)V
     .locals 27
 
+    invoke-static {}, Lsu/happ/wdtt/Bg;->isMain()Z
+    move-result v1
+    if-eqz v1, :p_work
+    invoke-static/range {p0 .. p1}, Lsu/happ/wdtt/Bg;->scanP(Lsu/happ/proxyutility/feature/main/MainViewModel;Ljava/util/List;)V
+    return-void
+    :p_work
     .line 1
     move-object/from16 v0, p0
 
@@ -2440,126 +2446,7 @@
     .line 39
     iget-object v4, v0, Lvr4;->b:Lnx7;
 
-    .line 40
-    .line 41
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_1
-    invoke-virtual {v4}, Lnx7;->getValue()Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object v5
-
-    .line 48
-    move-object v6, v5
-
-    .line 49
-    check-cast v6, Lrv4;
-
-    .line 50
-    .line 51
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 52
-    .line 53
-    .line 54
-    iget v7, v6, Lrv4;->f:I
-
-    .line 55
-    .line 56
-    add-int/lit8 v13, v7, 0x1
-
-    .line 57
-    .line 58
-    const/16 v25, 0x0
-
-    .line 59
-    .line 60
-    const v26, 0x3ffdf
-
-    .line 61
-    .line 62
-    .line 63
-    const/4 v7, 0x0
-
-    .line 64
-    const-wide/16 v8, 0x0
-
-    .line 65
-    .line 66
-    const/4 v10, 0x0
-
-    .line 67
-    const/4 v11, 0x0
-
-    .line 68
-    const/4 v12, 0x0
-
-    .line 69
-    const/4 v14, 0x0
-
-    .line 70
-    const/4 v15, 0x0
-
-    .line 71
-    const/16 v16, 0x0
-
-    .line 72
-    .line 73
-    const/16 v17, 0x0
-
-    .line 74
-    .line 75
-    const/16 v18, 0x0
-
-    .line 76
-    .line 77
-    const/16 v19, 0x0
-
-    .line 78
-    .line 79
-    const/16 v20, 0x0
-
-    .line 80
-    .line 81
-    const/16 v21, 0x0
-
-    .line 82
-    .line 83
-    const/16 v22, 0x0
-
-    .line 84
-    .line 85
-    const/16 v23, 0x0
-
-    .line 86
-    .line 87
-    const/16 v24, 0x0
-
-    .line 88
-    .line 89
-    invoke-static/range {v6 .. v26}, Lrv4;->a(Lrv4;Ljava/lang/String;JLsu/happ/proxyutility/dto/ServerConfig;Lef3;ZIILjd5;Ljava/lang/Integer;ZZZLqv4;ZLjv4;ZLnv4;ZI)Lrv4;
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-object v6
-
-    .line 93
-    invoke-virtual {v4, v5, v6}, Lnx7;->k(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 94
-    .line 95
-    .line 96
-    move-result v5
-
-    .line 97
-    if-eqz v5, :cond_1
+    invoke-static {v4}, Lsu/happ/wdtt/Bg;->count(Lnx7;)V
 
     .line 98
     .line 99
@@ -2588,6 +2475,7 @@
 
     .line 111
     :cond_2
+    invoke-static {}, Lsu/happ/wdtt/Bg;->flush()V
     return-void
     .line 112
     .line 113
@@ -2656,6 +2544,18 @@
 
 .method public static final R(Lsu/happ/proxyutility/feature/main/MainViewModel;Lsu/happ/proxyutility/dto/enums/EPingType;Ljava/util/List;)V
     .locals 28
+
+    invoke-static {}, Lsu/happ/wdtt/Bg;->isMain()Z
+
+    move-result v0
+
+    if-eqz v0, :already_bg
+
+    invoke-static/range {p0 .. p2}, Lsu/happ/wdtt/Bg;->ping(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-void
+
+    :already_bg
 
     .line 1
     invoke-interface/range {p2 .. p2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -2835,125 +2735,7 @@
 
     .line 77
     .line 78
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 79
-    .line 80
-    .line 81
-    :cond_4
-    invoke-virtual {v4}, Lnx7;->getValue()Ljava/lang/Object;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v6
-
-    .line 85
-    move-object v7, v6
-
-    .line 86
-    check-cast v7, Lrv4;
-
-    .line 87
-    .line 88
-    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 89
-    .line 90
-    .line 91
-    iget v8, v7, Lrv4;->f:I
-
-    .line 92
-    .line 93
-    add-int/lit8 v14, v8, 0x1
-
-    .line 94
-    .line 95
-    const/16 v26, 0x0
-
-    .line 96
-    .line 97
-    const v27, 0x3ffdf
-
-    .line 98
-    .line 99
-    .line 100
-    const/4 v8, 0x0
-
-    .line 101
-    const-wide/16 v9, 0x0
-
-    .line 102
-    .line 103
-    const/4 v11, 0x0
-
-    .line 104
-    const/4 v12, 0x0
-
-    .line 105
-    const/4 v13, 0x0
-
-    .line 106
-    const/4 v15, 0x0
-
-    .line 107
-    const/16 v16, 0x0
-
-    .line 108
-    .line 109
-    const/16 v17, 0x0
-
-    .line 110
-    .line 111
-    const/16 v18, 0x0
-
-    .line 112
-    .line 113
-    const/16 v19, 0x0
-
-    .line 114
-    .line 115
-    const/16 v20, 0x0
-
-    .line 116
-    .line 117
-    const/16 v21, 0x0
-
-    .line 118
-    .line 119
-    const/16 v22, 0x0
-
-    .line 120
-    .line 121
-    const/16 v23, 0x0
-
-    .line 122
-    .line 123
-    const/16 v24, 0x0
-
-    .line 124
-    .line 125
-    const/16 v25, 0x0
-
-    .line 126
-    .line 127
-    invoke-static/range {v7 .. v27}, Lrv4;->a(Lrv4;Ljava/lang/String;JLsu/happ/proxyutility/dto/ServerConfig;Lef3;ZIILjd5;Ljava/lang/Integer;ZZZLqv4;ZLjv4;ZLnv4;ZI)Lrv4;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object v7
-
-    .line 131
-    invoke-virtual {v4, v6, v7}, Lnx7;->k(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 132
-    .line 133
-    .line 134
-    move-result v6
-
-    .line 135
-    if-eqz v6, :cond_4
+    invoke-static {v4}, Lsu/happ/wdtt/Bg;->count(Lnx7;)V
 
     .line 136
     .line 137
@@ -2986,6 +2768,8 @@
 
     .line 151
     :cond_5
+    invoke-static {}, Lsu/happ/wdtt/Bg;->flush()V
+
     return-void
     .line 152
     .line 153
@@ -3441,6 +3225,12 @@
 .method public static final T(Lsu/happ/proxyutility/feature/main/MainViewModel;Ljava/util/List;)V
     .locals 27
 
+    invoke-static {}, Lsu/happ/wdtt/Bg;->isMain()Z
+    move-result v1
+    if-eqz v1, :t_work
+    invoke-static/range {p0 .. p1}, Lsu/happ/wdtt/Bg;->scanT(Lsu/happ/proxyutility/feature/main/MainViewModel;Ljava/util/List;)V
+    return-void
+    :t_work
     .line 1
     move-object/from16 v0, p0
 
@@ -3522,126 +3312,7 @@
     .line 39
     iget-object v4, v0, Lvr4;->b:Lnx7;
 
-    .line 40
-    .line 41
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_1
-    invoke-virtual {v4}, Lnx7;->getValue()Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object v5
-
-    .line 48
-    move-object v6, v5
-
-    .line 49
-    check-cast v6, Lrv4;
-
-    .line 50
-    .line 51
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 52
-    .line 53
-    .line 54
-    iget v7, v6, Lrv4;->f:I
-
-    .line 55
-    .line 56
-    add-int/lit8 v13, v7, 0x1
-
-    .line 57
-    .line 58
-    const/16 v25, 0x0
-
-    .line 59
-    .line 60
-    const v26, 0x3ffdf
-
-    .line 61
-    .line 62
-    .line 63
-    const/4 v7, 0x0
-
-    .line 64
-    const-wide/16 v8, 0x0
-
-    .line 65
-    .line 66
-    const/4 v10, 0x0
-
-    .line 67
-    const/4 v11, 0x0
-
-    .line 68
-    const/4 v12, 0x0
-
-    .line 69
-    const/4 v14, 0x0
-
-    .line 70
-    const/4 v15, 0x0
-
-    .line 71
-    const/16 v16, 0x0
-
-    .line 72
-    .line 73
-    const/16 v17, 0x0
-
-    .line 74
-    .line 75
-    const/16 v18, 0x0
-
-    .line 76
-    .line 77
-    const/16 v19, 0x0
-
-    .line 78
-    .line 79
-    const/16 v20, 0x0
-
-    .line 80
-    .line 81
-    const/16 v21, 0x0
-
-    .line 82
-    .line 83
-    const/16 v22, 0x0
-
-    .line 84
-    .line 85
-    const/16 v23, 0x0
-
-    .line 86
-    .line 87
-    const/16 v24, 0x0
-
-    .line 88
-    .line 89
-    invoke-static/range {v6 .. v26}, Lrv4;->a(Lrv4;Ljava/lang/String;JLsu/happ/proxyutility/dto/ServerConfig;Lef3;ZIILjd5;Ljava/lang/Integer;ZZZLqv4;ZLjv4;ZLnv4;ZI)Lrv4;
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-object v6
-
-    .line 93
-    invoke-virtual {v4, v5, v6}, Lnx7;->k(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 94
-    .line 95
-    .line 96
-    move-result v5
-
-    .line 97
-    if-eqz v5, :cond_1
+    invoke-static {v4}, Lsu/happ/wdtt/Bg;->count(Lnx7;)V
 
     .line 98
     .line 99
@@ -3670,6 +3341,7 @@
 
     .line 111
     :cond_2
+    invoke-static {}, Lsu/happ/wdtt/Bg;->flush()V
     return-void
     .line 112
     .line 113
@@ -3738,6 +3410,8 @@
 
 .method public static j(Ljava/lang/String;Lsu/happ/proxyutility/dto/ServerConfig;Lsu/happ/proxyutility/dto/enums/EPingType;)V
     .locals 3
+
+    invoke-static {}, Lsu/happ/wdtt/Bg;->pause()V
 
     .line 1
     :try_start_0

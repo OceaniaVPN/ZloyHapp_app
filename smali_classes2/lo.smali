@@ -155,6 +155,10 @@
 
     .line 17
     .line 18
+    invoke-static/range {p2 .. p2}, Lsu/happ/wdtt/Tweaks;->hwid(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
     invoke-virtual {p8, v0, p2}, Lokhttp3/Request$Builder;->header(Ljava/lang/String;Ljava/lang/String;)Lokhttp3/Request$Builder;
 
     .line 19
@@ -639,6 +643,10 @@
     .line 263
     .line 264
     const-string p3, "4.13.0"
+
+    invoke-static/range {p3 .. p3}, Lsu/happ/wdtt/Tweaks;->version(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p3
 
     .line 265
     .line 266

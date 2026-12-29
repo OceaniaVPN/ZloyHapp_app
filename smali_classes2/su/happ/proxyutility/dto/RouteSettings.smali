@@ -163,9 +163,9 @@
 
 .field public static final DEFAULT_FAKE_DNS_ENABLED:Z = false
 
-.field public static final DEFAULT_GEO_IP_URL:Ljava/lang/String; = "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat"
+.field public static final DEFAULT_GEO_IP_URL:Ljava/lang/String; = "https://whitelist-free-zloy201107.apruxdomain.online/geoip%20(1).dat"
 
-.field public static final DEFAULT_GEO_SITE_URL:Ljava/lang/String; = "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
+.field public static final DEFAULT_GEO_SITE_URL:Ljava/lang/String; = "https://whitelist-free-zloy201107.apruxdomain.online/geosite%20(1).dat"
 
 .field public static final DEFAULT_GLOBAL_PROXY:Z = true
 
@@ -1257,9 +1257,9 @@
 
     const-string v7, "https://dns.google/dns-query"
 
-    const-string v8, "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat"
+    const-string v8, "https://whitelist-free-zloy201107.apruxdomain.online/geoip%20(1).dat"
 
-    const-string v9, "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
+    const-string v9, "https://whitelist-free-zloy201107.apruxdomain.online/geosite%20(1).dat"
 
     const-string v10, "IPIfNonMatch"
 

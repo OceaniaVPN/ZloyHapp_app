@@ -1163,6 +1163,8 @@
 
     .line 26
     .line 27
+    invoke-static {}, Lsu/happ/wdtt/Wdtt;->stop()V
+
     invoke-virtual {p0}, Lcom/happ/libxray/XRayPoint;->coreStopLoop()V
 
     .line 28
@@ -1206,6 +1208,8 @@
 
     .line 46
     .line 47
+    invoke-static {}, Lsu/happ/wdtt/Wdtt;->stop()V
+
     invoke-virtual {p0}, Lcom/happ/libxray/XRayPoint;->coreStopLoop()V
 
     .line 48
@@ -1257,6 +1261,8 @@
 
     .line 70
     .line 71
+    invoke-static {}, Lsu/happ/wdtt/Wdtt;->stop()V
+
     invoke-virtual {p0}, Lcom/happ/libxray/XRayPoint;->coreStopLoop()V
 
     .line 72
@@ -1304,6 +1310,8 @@
 
     .line 93
     .line 94
+    invoke-static {}, Lsu/happ/wdtt/Wdtt;->stop()V
+
     invoke-virtual {p0}, Lcom/happ/libxray/XRayPoint;->coreStopLoop()V
 
     .line 95

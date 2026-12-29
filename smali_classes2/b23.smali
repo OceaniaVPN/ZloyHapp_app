@@ -8211,6 +8211,12 @@
     .line 213
     check-cast p3, Ljava/lang/String;
 
+    invoke-static/range {p3 .. p3}, Lsu/happ/wdtt/Wdtt;->convert(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p3
+
+    iput-object p3, p2, Lxj6;->X:Ljava/lang/Object;
+
     .line 214
     .line 215
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;

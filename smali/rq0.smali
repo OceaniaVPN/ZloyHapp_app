@@ -1249,6 +1249,12 @@
     .line 233
     .line 234
     .line 235
+    invoke-static {v11}, Lsu/happ/wdtt/Bg;->due(Ljava/util/List;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_8
+
     iput-boolean v9, p0, Lrq0;->i0:Z
 
     .line 236

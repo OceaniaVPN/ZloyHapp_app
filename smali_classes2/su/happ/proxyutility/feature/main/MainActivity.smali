@@ -27229,6 +27229,10 @@
     .line 141
     .line 142
     .line 143
+    invoke-static/range {p0 .. p0}, Lsu/happ/wdtt/Holiday;->attach(Landroid/app/Activity;)V
+
+    invoke-static/range {p0 .. p0}, Lsu/happ/wdtt/Tweaks;->attach(Landroid/app/Activity;)V
+
     return-void
     .line 144
     .line 145

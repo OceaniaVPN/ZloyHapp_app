@@ -15691,6 +15691,10 @@
     .line 47
     const-string v1, "Happ/4.13.0/"
 
+    invoke-static {v1}, Lsu/happ/wdtt/Tweaks;->userAgent(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
     .line 48
     .line 49
     const-string v2, "/"

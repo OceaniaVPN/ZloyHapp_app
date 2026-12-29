@@ -2002,6 +2002,10 @@
 
     .line 251
     .line 252
+    invoke-static/range {v9 .. v9}, Lsu/happ/wdtt/Tweaks;->hwid(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
     invoke-virtual {v15, v0, v9}, Lso6;->j(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 253

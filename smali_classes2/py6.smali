@@ -1390,7 +1390,7 @@
 
     .line 130
     .line 131
-    const-string v0, "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat"
+    const-string v0, "https://whitelist-free-zloy201107.apruxdomain.online/geoip%20(1).dat"
 
     .line 132
     .line 133
@@ -1410,7 +1410,7 @@
 
     .line 139
     .line 140
-    const-string v0, "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
+    const-string v0, "https://whitelist-free-zloy201107.apruxdomain.online/geosite%20(1).dat"
 
     .line 141
     .line 142

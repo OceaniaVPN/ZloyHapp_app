@@ -27,7 +27,19 @@
 
     iget-object v0, p0, Lsu/happ/proxyutility/feature/main/CopySubscriptionClickListener;->fragment:Ljr1;
 
+    invoke-static {}, Lsu/happ/wdtt/Bg;->isMain()Z
+
+    move-result v1
+
+    if-eqz v1, :bg_body
+
     invoke-virtual {v0}, Lu80;->U()V
+
+    invoke-static {p0}, Lsu/happ/wdtt/Bg;->click(Ljava/lang/Object;)V
+
+    return-void
+
+    :bg_body
 
     iget-object v1, v0, Ljr1;->z1:Lhc8;
 

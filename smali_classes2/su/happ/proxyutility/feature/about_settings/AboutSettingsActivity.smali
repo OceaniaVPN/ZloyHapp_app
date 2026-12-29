@@ -1326,6 +1326,11 @@
     .line 586
     move-result-object v1
 
+    invoke-static/range {v1 .. v1}, Lsu/happ/wdtt/Tweaks;->hwid(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+
     .line 587
     iget-object v4, v0, Lsu/happ/proxyutility/feature/about_settings/AboutSettingsActivity;->Q0:Lu5;
 

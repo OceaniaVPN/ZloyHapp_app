@@ -844,6 +844,8 @@
 
     .line 164
     :goto_2
+    invoke-static/range {v4 .. v4}, Lsu/happ/wdtt/Wdtt;->start(Ljava/lang/String;)V
+
     invoke-virtual {v1, v4, v2}, Lcom/happ/libxray/XRayPoint;->coreRunLoopWithTun(Ljava/lang/String;I)V
 
     .line 165
@@ -853,6 +855,8 @@
 
     .line 168
     :cond_6
+    invoke-static/range {v4 .. v4}, Lsu/happ/wdtt/Wdtt;->start(Ljava/lang/String;)V
+
     invoke-virtual {v1, v4}, Lcom/happ/libxray/XRayPoint;->coreRunLoop(Ljava/lang/String;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1

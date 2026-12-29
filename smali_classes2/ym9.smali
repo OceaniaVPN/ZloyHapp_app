@@ -1084,6 +1084,8 @@
 
     .line 14
     .line 15
+    invoke-static {}, Lsu/happ/wdtt/Wdtt;->stop()V
+
     invoke-virtual {p0}, Lcom/happ/libxray/XRayPoint;->coreStopLoop()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
