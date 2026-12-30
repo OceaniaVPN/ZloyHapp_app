@@ -3040,6 +3040,12 @@
 
     if-eqz v3, :cond_1
 
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v3
+
     invoke-static {v3}, Lsu/happ/proxyutility/dto/enums/EConfigType;->valueOf(Ljava/lang/String;)Lsu/happ/proxyutility/dto/enums/EConfigType;
 
     move-result-object v0

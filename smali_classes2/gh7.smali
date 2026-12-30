@@ -209,7 +209,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->g()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
 
     .line 58
     .line 59
@@ -686,7 +686,7 @@
     .line 292
     .line 293
     :cond_d
-    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->g()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
 
     .line 294
     .line 295
@@ -716,7 +716,7 @@
     .line 307
     .line 308
     :cond_e
-    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->g()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
 
     .line 309
     .line 310
@@ -933,7 +933,7 @@
 
     .line 409
     .line 410
-    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->g()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+    invoke-virtual {v2}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
 
     .line 411
     .line 412
@@ -1508,7 +1508,7 @@
     move-result-object v3
 
     .line 92
-    invoke-virtual {p1}, Lsu/happ/proxyutility/dto/ServerConfig;->g()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
+    invoke-virtual {p1}, Lsu/happ/proxyutility/dto/ServerConfig;->h()Lsu/happ/proxyutility/dto/XRayConfig$OutboundBean;
 
     .line 93
     .line 94
